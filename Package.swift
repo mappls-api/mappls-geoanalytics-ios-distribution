@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapplsGeoanalytics",
-            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-geoanalytics/MapplsGeoanalytics.xcframework-2.0.1.zip",
-            checksum: "f94ca87a202404a2a0a3c256dfc4c9b6b4abb9bb7bc0957190d919c059ddf098"
+            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-geoanalytics/MapplsGeoanalytics.xcframework-2.0.2.zip",
+            checksum: "4358bf210f81ea61e3f07a25cdd80f8d86ca5c348cf4c08fee038c34c9cabe62"
         )
     ]
 )
